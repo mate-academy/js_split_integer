@@ -17,10 +17,11 @@
   "devDependencies": {
     "@mate-academy/eslint-config": "latest",
     "@mate-academy/scripts": "^2.1.3",
+    "@types/jest": "^30.0.0",
     "eslint": "^8.57.0",
     "eslint-plugin-jest": "^22.4.1",
     "eslint-plugin-node": "^8.0.1",
-    "jest": "^24.5.0",
+    "jest": "^24.9.0",
     "prettier": "^3.3.2"
   },
   "mateAcademy": {
